@@ -311,6 +311,8 @@ h2, h3, h6, p, li { white-space: pre-wrap; }
 .ar-pastwork { aspect-ratio: 1.33333; }
 .ar-mobileshop { aspect-ratio: 1.70857; }
 .ar-gpcasino { aspect-ratio: 1.33444; }
+.ar-wheretowatch { aspect-ratio: 3.2143; }
+@media (max-width: 809.98px) { .ar-wheretowatch { aspect-ratio: 1.8; } }
 
 /* ---------- About (feature rows) ---------- */
 .feature {
