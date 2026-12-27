@@ -173,21 +173,42 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">4. Not knowing what to watch</h3>
+        <h3 class="t-h3">4. Get inspired</h3>
       </div>
       <div class="case-text__body t-body">
-        <p><strong>Problem</strong></p>
-        <p>A young user told me he does not have the patience to search for a movie. He wanted something quick, like Tinder.</p>
+        <p><strong>User request</strong></p>
+        <p>A Gen Z user told me that looking through all the carousels for something to watch was a hassle. They wanted an easier way, where movies are shown to them one by one, like in Tinder.</p>
         <p class="sp"></p>
-        <p><strong>Solution</strong></p>
-        <p>Get inspired shows one movie at a time. Swipe right if you liked it, down to save it, left to skip. The app uses this to suggest other movies.</p>
+        <p><strong>The difficult part</strong></p>
+        <p>The idea was simple, but what should a swipe to the right mean? And a swipe to the left? The app also learns from the swipes, so a wrong meaning would lead to the wrong movies.</p>
         <p class="sp"></p>
-        <p><strong>What I corrected</strong></p>
-        <p>Saving a movie first moved the card up, the same as skipping. That was confusing, so saving got its own direction.</p>
+        <p><strong>What each swipe means</strong></p>
+        <ul>
+        <li>Right is “Liked it”. You watched the movie and liked it. This is the strongest signal, so the app looks for similar movies.</li>
+        <li>Down is “Watchlist”. You want to see the movie, but you have not watched it yet. That is why it is not on the right, and why it counts only half as much as a like.</li>
+        <li>Left is “Skip”. You may not have seen the movie, while the genre can still be interesting to you. A skip does not change your suggestions.</li>
+        <li>Up is “Not interested”. This is a choice you make on purpose, to see less of this kind of movie.</li>
+        </ul>
+        <p class="sp"></p>
+        <p><strong>What I changed</strong></p>
+        <p>In the first versions, left meant “Not for me” and it lowered your interest in those genres. I moved that to its own action, so a quick swipe to the left can no longer do that by accident.</p>
       </div>
     </div>
     <div class="case-images">
-      <div class="case-img" style="--ar:1.69133"><img src="assets/images/wheretowatch/personal.jpg" alt="Get inspired, the Watchlist and the Interests page" loading="lazy"></div>
+      <div class="case-img" style="--ar:1.92308"><img src="assets/images/wheretowatch/swipes.jpg" alt="The four swipe directions: right is Liked it, down is Watchlist, left is Skip and up is Not interested" loading="lazy"></div>
+    </div>
+    <div class="case-text">
+      <div class="case-text__title">
+        <h3 class="t-h3">Personal suggestions</h3>
+      </div>
+      <div class="case-text__body t-body">
+        <p>The more you use it, the better the suggestions fit. Every like tells the app more about the genres, countries and people you enjoy.</p>
+        <p class="sp"></p>
+        <p>Each suggestion says why it is shown, such as “Because you liked The Matrix”. The Interests page shows what the app has learned, and you can remove anything that is not right.</p>
+      </div>
+    </div>
+    <div class="case-images">
+      <div class="case-img" style="--ar:1.6"><img src="assets/images/wheretowatch/learning.jpg" alt="Liked movies, a suggestion based on The Matrix and the Interests page" loading="lazy"></div>
     </div>
     <div class="case-divider"></div>
   </section>
