@@ -48,13 +48,15 @@
 
   <section class="case-section reveal">
     <div class="case-text">
-      <div class="case-text__title"><h3 class="t-h3">Summary</h3></div>
+      <div class="case-text__title">
+        <h3 class="t-h3">Summary</h3>
+      </div>
       <div class="case-text__body t-body">
-        <p>A movie is on Netflix in one country and missing in the next. I designed a mobile app that tells a VPN user which country to connect to, and shipped it.</p>
+        <p>A movie is on Netflix in one country and missing in the next. I designed a mobile app that tells a VPN user where to watch it, and shipped it.</p>
       </div>
     </div>
     <div class="case-images" style="--rad:16px">
-      <div class="case-img" style="--ar:1.59574"><img src="assets/images/wheretowatch/hero.jpg" alt="Where to watch home screen" loading="lazy"></div>
+      <div class="case-img" style="--ar:1.59574"><img src="assets/images/wheretowatch/hero.jpg" alt="Where to watch home screen with search, Get inspired and rows of posters" loading="lazy"></div>
     </div>
     <div class="case-actions case-actions--center">
       <a class="btn btn--dark" href="https://watch.kaminlung.com" target="_blank" rel="noopener">Open the app<svg class="btn__arrow" viewBox="0 0 13 13" aria-hidden="true"><path d="M 12.741 7.231 L 7.124 12.746 C 6.779 13.085 6.221 13.085 5.876 12.746 L 0.259 7.231 C -0.086 6.892 -0.086 6.344 0.259 6.005 C 0.603 5.667 1.162 5.667 1.507 6.005 L 5.617 10.041 L 5.617 0 L 7.383 0 L 7.383 10.041 L 11.493 6.005 C 11.838 5.667 12.397 5.667 12.741 6.005 C 13.086 6.344 13.086 6.892 12.741 7.231 Z"/></svg></a>
@@ -71,10 +73,10 @@
         <p class="t-small">Claude Code (builds), TMDB data</p>
       </div>
       <div class="case-text__body">
-        <h3 class="t-h3">Status</h3>
-        <p class="t-body">Live · installable on a phone</p>
+        <h3 class="t-h3">Timeline</h3>
+        <p class="t-body">21 – 26 December 2026 · 217 commits · v2.3.6</p>
         <h3 class="t-h3">Live</h3>
-        <p class="t-body"><a href="https://watch.kaminlung.com" target="_blank" rel="noopener">watch.kaminlung.com</a></p>
+        <p class="t-body"><a href="https://watch.kaminlung.com" target="_blank" rel="noopener">watch.kaminlung.com</a> · installable on a phone</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -86,11 +88,11 @@
         <h3 class="t-h3">At a glance</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>The problem</strong><br>Lookups answer “is it here?” With a VPN the real question is the reverse: which country has this film, on a service I pay for?</p>
+        <p><strong>The problem</strong><br>Lookups answer “is it here?” With a VPN the real question is the reverse: where can I watch this, on a service I pay for?</p>
         <p class="sp"></p>
-<p><strong>What I did</strong><br>Flipped the interface. Film first, then services I use, then a list of countries. Defaults and ordering do the filtering for me.</p>
+        <p><strong>What I did</strong><br>Flipped the interface. Film first, then my services, then a list of countries. Then I added a second way in, for when you don’t know what to watch: swipe, and let the app learn.</p>
         <p class="sp"></p>
-<p><strong>The result</strong><br>A shipped, working product. Dozens of design iterations, five major reversals, live at my own domain and installable on a phone.</p>
+        <p><strong>The result</strong><br>A shipped, working product, live at my own domain and installable on a phone. Built in six days of short loops, with many choices reversed along the way.</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -102,11 +104,11 @@
         <h3 class="t-h3">Who did what</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>I made every design decision. Claude wrote the code.</strong></p>
+        <p><strong>I directed the design. Claude wrote the code.</strong></p>
         <p class="sp"></p>
-<p><strong>What I did</strong><br>Framed the problem and set five rules. Reviewed each change on the real screen and decided what to keep. Reversed what didn’t work. Wrote the handover brief that carried my rules between sessions.</p>
+        <p><strong>What I did</strong><br>Framed the problem and set the rules. Reviewed each change on the real screen, decided what to keep and reversed what didn’t work.</p>
         <p class="sp"></p>
-<p><strong>What Claude did</strong><br>Wrote HTML, CSS and JavaScript from my instructions. It also added things on its own, and I removed those when they broke the “really simple” rule.</p>
+        <p><strong>What Claude did</strong><br>Wrote the HTML, CSS and JavaScript from my instructions, tested it in a browser, and offered options. Some features were its suggestions that I picked. It also added things on its own, and I removed those when they broke the “really simple” rule.</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -118,15 +120,29 @@
         <h3 class="t-h3">01 · Problem and goal</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>The answer I need is a country, not a yes or no</strong></p>
+        <p><strong>The right question is “where”, not “is it here?”</strong></p>
         <p class="sp"></p>
-<p>I use a VPN, so I start from the film and choose the country. I only care about five services: Netflix, Prime Video, Disney+, Apple TV and HBO Max. The reference tool, wheretowatch.stream, shows availability, but I wanted the order flipped: service first, countries underneath, and nothing I don’t use.</p>
+        <p>I use a VPN, so I start from the film and choose the country. I only care about a few services: mainly Netflix, Prime Video and Disney+, sometimes Apple TV and HBO Max. The reference tool, wheretowatch.stream, shows availability, but I wanted the order flipped: service first, countries underneath.</p>
         <p class="sp"></p>
-<p><strong>Goal.</strong> Pick a country in seconds. From opening the app to knowing which country to connect to, on a phone, in a few taps.</p>
+        <p><strong>Goal.</strong> Pick a country in seconds, on a phone, in a few taps.</p>
         <p class="sp"></p>
-<p><strong>Constraint.</strong> Free data only. TMDB’s API (JustWatch data). No paid key in a public file, one HTML file, no build step.</p>
+        <p><strong>Constraint.</strong> Free data only: TMDB’s API, with availability from JustWatch. One HTML file, no build step.</p>
+      </div>
+    </div>
+    <div class="case-text">
+      <div class="case-text__title">
+        <h3 class="t-h3">Rules I kept repeating</h3>
+      </div>
+      <div class="case-text__body t-body">
+        <p><strong>Really simple</strong><br>Don’t add things I didn’t ask for.</p>
         <p class="sp"></p>
-<p><strong>Principle.</strong> Really simple. Don’t add anything I didn’t ask for. If it isn’t helping the answer, it goes.</p>
+        <p><strong>Details high, no scrolling</strong><br>On a phone the answer must sit near the top.</p>
+        <p class="sp"></p>
+        <p><strong>Defaults that fit me</strong><br>Subscription is preselected, my services come first, the last country is remembered.</p>
+        <p class="sp"></p>
+        <p><strong>Never hide titles</strong><br>Sorting reorders, it does not filter.</p>
+        <p class="sp"></p>
+        <p><strong>Say what is a guess</strong><br>Anything untested or unverified is called out plainly.</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -135,22 +151,58 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">02 · From first version to final</h3>
+        <h3 class="t-h3">02 · Development process</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>Five looks, each a reaction to the last</strong></p>
+        <p><strong>Six days, six questions</strong></p>
         <p class="sp"></p>
-<p>Screens captured from the git history at each stage. Every step was a reaction to the previous one.</p>
+        <p><strong>Day 1 · 21 Dec · Can it answer the question?</strong><br>Search, poster rows, a movie drawer and streaming tiles. The country dropdown became chips. I tried glass and an aurora background, then settled on a gold cinema look. By midnight it was installable, had TV shows, and had a first Browse grid with filters.</p>
+        <p class="sp"></p>
+        <p><strong>Day 2 · 22 Dec · Can I explore, not just search?</strong><br>Browse got sticky bars, a clearer sort control and a pager for each device. Bookmarks with Undo. Search for people, with a drawer that lists their titles. Then a consistency pass over type, heights, corners and icons.</p>
+        <p class="sp"></p>
+        <p><strong>Day 3 · 23 Dec · Does it feel like an app?</strong><br>A short day. The installed app now runs under the iPhone status bar.</p>
+        <p class="sp"></p>
+        <p><strong>Day 4 · 24 Dec · Does it know me?</strong><br>The biggest day, with 96 commits. A swipe screen called Get inspired, a For you page, a Home row based on my taste, a setting for my own services, and a new rule: the service comes first, not the country.</p>
+        <p class="sp"></p>
+        <p><strong>Day 5 · 25 Dec · Are the small things right?</strong><br>Poster badges, provider logos and poster sizes. A redesigned movie drawer that shows my services before I scroll. Smarter ranking of the picks.</p>
+        <p class="sp"></p>
+        <p><strong>Day 6 · 26 Dec · What breaks in daily use?</strong><br>Search now shows every title instead of the first six. Fixes for the iPhone status bar blur and for the bottom bar that jumped above the keyboard.</p>
+      </div>
+    </div>
+    <div class="case-text">
+      <div class="case-text__title">
+        <h3 class="t-h3">How each loop worked</h3>
+      </div>
+      <div class="case-text__body t-body">
+        <p><strong>Look, react, change, look again</strong></p>
+        <p class="sp"></p>
+        <p>I looked at the live app, often from an iPhone screenshot, and said what felt wrong. Claude changed it, and I looked again. Most commits are one small, named change.</p>
+        <p class="sp"></p>
+        <p>A handover file keeps my rules and the reason behind each decision, in my own words where I gave one. If I gave no reason, it says so. Every new session starts from that file, and this case study was written from it.</p>
+      </div>
+    </div>
+    <div class="case-divider"></div>
+  </section>
+
+  <section class="case-section reveal">
+    <div class="case-text">
+      <div class="case-text__title">
+        <h3 class="t-h3">03 · The first looks</h3>
+      </div>
+      <div class="case-text__body t-body">
+        <p><strong>Five looks, each a reaction to the last</strong></p>
+        <p class="sp"></p>
+        <p>Screens captured from the git history. Every step was a reaction to the previous one.</p>
         <p class="sp"></p>
         <p><strong>1 · First build.</strong> Dropdown, Search button, teal.</p>
         <p><strong>2 · Country chips.</strong> Dropdown replaced.</p>
         <p><strong>3 · Glass and aurora.</strong> An experiment, with the search inside the bar.</p>
         <p><strong>4 · Gold cinema.</strong> Soon after, I chose a direction.</p>
-        <p><strong>5 · Final.</strong> Quieter, bookmarks, a browse grid below.</p>
+        <p><strong>5 · Settled.</strong> Quieter, with bookmarks and a browse grid below. The base for everything after.</p>
       </div>
     </div>
     <div class="case-images" style="--rad:16px">
-      <div class="case-img" style="--ar:3.0351"><img src="assets/images/wheretowatch/five-looks.jpg" alt="Five versions of the app, from first build to final" loading="lazy"></div>
+      <div class="case-img" style="--ar:3.0351"><img src="assets/images/wheretowatch/five-looks.jpg" alt="Five early versions of the app, from the first build to the settled gold look" loading="lazy"></div>
     </div>
     <div class="case-divider"></div>
   </section>
@@ -158,16 +210,14 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">03 · Decision 1: Choosing a country</h3>
+        <h3 class="t-h3">04 · Decision 1: Choosing a country</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>A dropdown hides the thing I use most</strong></p>
+        <p><strong>A dropdown hides the thing I use most</strong></p>
         <p class="sp"></p>
-<p><strong>What I noticed</strong><br>I change country constantly when comparing, and the dropdown cost a tap each time.</p>
+        <p><strong>What I noticed</strong><br>I change country constantly when comparing, and the dropdown cost a tap each time.</p>
         <p class="sp"></p>
-<p><strong>What I changed</strong><br>Horizontal chips with a faded edge, the last country remembered, the Netherlands as first-visit default. The Search button moved inside the bar, results appear as you type, and an IMDb link can be pasted.</p>
-        <p class="sp"></p>
-<p><strong>Speed of iteration</strong><br>Dropdown out, chips in, “remember last country” and divider removal all landed in one quick pass.</p>
+        <p><strong>What I changed</strong><br>Horizontal chips with a faded edge, the last country remembered, the Netherlands as first-visit default. The Search button moved inside the bar, results appear as you type, and an IMDb link can be pasted.</p>
       </div>
     </div>
     <div class="case-images" style="--rad:16px">
@@ -179,18 +229,18 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">04 · Decision 2: The movie drawer</h3>
+        <h3 class="t-h3">05 · Decision 2: The movie drawer</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>One state beat two: the half-height drawer was dropped almost at once</strong></p>
+        <p><strong>One state beat two</strong></p>
         <p class="sp"></p>
-<p><strong>What I noticed</strong><br>On a phone, a half-open drawer made me do extra work (drag, then scroll) before seeing the one thing I came for.</p>
+        <p><strong>What I noticed</strong><br>On a phone, a half-open drawer made me do extra work (drag, then scroll) before seeing the one thing I came for.</p>
         <p class="sp"></p>
-<p><strong>What I changed</strong><br>Removed the half state. Closing is a drag down on phones, with a handle and ✕ fixed in place. Desktop has no drag, only ✕, Esc or a click outside.</p>
+        <p><strong>What I changed</strong><br>Removed the half state. On phones you drag down to close. Desktop has no drag, only ✕, Esc or a click outside.</p>
         <p class="sp"></p>
-<p><strong>Tuning by feel</strong><br>Close threshold: 20% of height, then 40%, then back to 20% or a quick flick. I trusted what my thumb felt.</p>
+        <p><strong>Tuning by feel</strong><br>Close threshold: 20% of height, then 40%, then back to 20% or a quick flick.</p>
         <p class="sp"></p>
-<p><strong>Also</strong><br>Services with no country are dimmed and disabled, so no tap leads to an empty list.</p>
+        <p><strong>Second pass, day 5</strong><br>I still had to scroll to see where a film was streaming. I picked one of four mockups: my services now show as logos on the poster, and one line above the tiles names the first country that has it.</p>
       </div>
     </div>
     <div class="case-images" style="--rad:16px">
@@ -202,18 +252,16 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">05 · Decision 3: Exploring</h3>
+        <h3 class="t-h3">06 · Decision 3: Exploring</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>Five tabs and many rows became one grid with filters</strong></p>
+        <p><strong>Five tabs and many rows became one grid with filters</strong></p>
         <p class="sp"></p>
-<p><strong>What I noticed</strong><br>The tab design repeated itself: lots of scrolling, many rows, no way to combine a service with a genre or country.</p>
+        <p><strong>What I noticed</strong><br>The tab design repeated itself: lots of scrolling, many rows, no way to combine a service with a genre or country.</p>
         <p class="sp"></p>
-<p><strong>What I changed</strong><br>One grid with numbered pages and a single filter system. Subscription is the default type. Sorting never hides a title: no hidden vote, runtime or date limits.</p>
+        <p><strong>What I changed</strong><br>One grid with numbered pages and a single filter system. Country is where it streams. Made in is where it was made. So “made in Hong Kong, streaming in Japan” is possible.</p>
         <p class="sp"></p>
-<p><strong>Cost of being wrong</strong><br>The tabs were short-lived. I replaced them as soon as I saw the problem on the real screen.</p>
-        <p class="sp"></p>
-<p><strong>Sort took three tries</strong><br>A chip, then buried inside the Filters drawer, then its own chip again with the active choice always visible and Popular first.</p>
+        <p><strong>Sort took three tries</strong><br>A chip, then buried inside the Filters drawer, then its own chip again with the active choice always visible.</p>
       </div>
     </div>
     <div class="case-images" style="--rad:16px">
@@ -225,22 +273,72 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">06 · More decisions</h3>
+        <h3 class="t-h3">07 · Getting personal</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>Smaller choices that made it feel finished</strong></p>
+        <p><strong>From a search box to picks that fit me</strong></p>
         <p class="sp"></p>
-<p><strong>Top match opens first</strong><br>Up to six results would push the answer down. The best match opens, the rest fold into one slim bar.</p>
+        <p><strong>Where it came from</strong><br>A young user told me he doesn’t have the patience to search for a movie, and wanted a quick, Tinder-like way to find one. That became Get inspired.</p>
         <p class="sp"></p>
-<p><strong>Five services first</strong><br>Netflix to HBO Max in fixed order. Name variants merge. Everything else waits in a collapsed group.</p>
+        <p><strong>Each direction means one thing</strong><br>Right: I watched it and liked it. Down: I want to see it. Left: skip, no judgement. Up: not interested. I split the last two after noticing that most films are unseen, but not wanted.</p>
         <p class="sp"></p>
-<p><strong>People search</strong><br>A person’s list shows only titles on my five services, with no shorts or “Self” roles.</p>
+        <p><strong>A UX mistake I caught</strong><br>Adding to the watchlist first flew the card upward, the same way as Skip. That taught the wrong gesture, so Watchlist got its own direction: down.</p>
         <p class="sp"></p>
-<p><strong>Sticky bars that hand over</strong><br>The country row fades as the filter bar sticks, and a Country chip unfolds so I never lose my place.</p>
+        <p><strong>For you</strong><br>Watchlist, Likes and Interests on one page. Interests shows what the app learned as small pills. Tap one to remove it, with Undo.</p>
         <p class="sp"></p>
-<p><strong>Pager per device</strong><br>Phones: Previous, a typeable page box, Next. Desktop: 1 2 3 … 498 499 500, the same count at both ends.</p>
+        <p><strong>An empty page that explains itself</strong><br>A new user sees a gold panel with two movie cards and a “Start swiping” button instead of three empty tabs.</p>
+      </div>
+    </div>
+    <div class="case-images" style="--rad:16px">
+      <div class="case-img" style="--ar:1.42379"><img src="assets/images/wheretowatch/personal.jpg" alt="Get inspired swipe card, the Watchlist, and the Interests tab" loading="lazy"></div>
+    </div>
+    <div class="case-divider"></div>
+  </section>
+
+  <section class="case-section reveal">
+    <div class="case-text">
+      <div class="case-text__title">
+        <h3 class="t-h3">08 · Services first</h3>
+      </div>
+      <div class="case-text__body t-body">
+        <p><strong>The service decides, then the country</strong></p>
         <p class="sp"></p>
-<p><strong>Bookmarks with Undo</strong><br>Saved on the device. A glass toast confirms each change and moves into an open drawer so it stays tappable.</p>
+        <p><strong>A wrong label</strong><br>Results were first checked against one country. The Avengers showed as unavailable, though it was on a service in the United States. Now a title counts as mine if it is on one of my services in any country.</p>
+        <p class="sp"></p>
+        <p><strong>Sorted by what I can watch</strong><br>Search results and a person’s titles start with “On your services”. The rest follow below, so nothing is hidden.</p>
+        <p class="sp"></p>
+        <p><strong>Show the service, not a sentence</strong><br>Provider logos sit on the poster, bottom left. They started as a line of text, moved under the poster, then above the title, and ended up on the poster so they are always in the same place.</p>
+        <p class="sp"></p>
+        <p><strong>Only the ones I pay for</strong><br>I choose which of the five services are mine. Home, Browse and Get inspired follow that choice.</p>
+      </div>
+    </div>
+    <div class="case-images" style="--rad:16px">
+      <div class="case-img" style="--ar:0.96564;--w:75%"><img src="assets/images/wheretowatch/services.jpg" alt="Search results split by my services, and the Browse grid with provider logos" loading="lazy"></div>
+    </div>
+    <div class="case-divider"></div>
+  </section>
+
+  <section class="case-section reveal">
+    <div class="case-text">
+      <div class="case-text__title">
+        <h3 class="t-h3">09 · Where I changed my mind</h3>
+      </div>
+      <div class="case-text__body t-body">
+        <p><strong>The reversals are part of the design</strong></p>
+        <p class="sp"></p>
+        <p><strong>Bookmarks → Watchlist</strong><br>It says the title is meant to be watched, and separates it from a Like.</p>
+        <p class="sp"></p>
+        <p><strong>Number on the For you tab → removed</strong><br>It made it feel like I had missed notifications.</p>
+        <p class="sp"></p>
+        <p><strong>Poster size → bigger, then back</strong><br>I asked for larger posters like the IMDb app. On the real screen they looked odd next to Browse, so I went back, with a hint of the fourth poster.</p>
+        <p class="sp"></p>
+        <p><strong>Picked for you → second, first, second</strong><br>It also showed films from other countries for a while. Now it only holds films made in the chosen country, so the row matches its title.</p>
+        <p class="sp"></p>
+        <p><strong>Background glow → removed, then brought back still</strong><br>Only the film grain moves.</p>
+        <p class="sp"></p>
+        <p><strong>Tappable title → plain text</strong><br>It caused many misclicks.</p>
+        <p class="sp"></p>
+        <p><strong>“Streaming now in” → “Watch in”</strong><br>Shorter, clearer, and it covers TV shows too.</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -249,22 +347,21 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">07 · The result</h3>
+        <h3 class="t-h3">10 · The result</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>Home, then answer, then countries</strong></p>
-        <p class="sp"></p>
+        <p><strong>Home, then answer, then countries</strong></p>
       </div>
     </div>
     <div class="case-images" style="--rad:16px">
-      <div class="case-img" style="--ar:0.8871;--w:75%"><img src="assets/images/wheretowatch/result.jpg" alt="Home screen and the answer drawer" loading="lazy"></div>
+      <div class="case-img" style="--ar:0.96564;--w:75%"><img src="assets/images/wheretowatch/result.jpg" alt="Current home screen and the movie drawer for The Matrix" loading="lazy"></div>
     </div>
     <div class="case-text">
       <div class="case-text__title">
         <h3 class="t-h3">Shipped</h3>
       </div>
       <div class="case-text__body t-body">
-<p>One HTML file. Installable as an app. Share links open a title directly. Live at <a href="https://watch.kaminlung.com" target="_blank" rel="noopener">watch.kaminlung.com</a>.</p>
+        <p>One HTML file. Installable as an app. Share links open a title directly. Live at <a href="https://watch.kaminlung.com" target="_blank" rel="noopener">watch.kaminlung.com</a>.</p>
       </div>
     </div>
     <div class="case-text">
@@ -272,7 +369,7 @@
         <h3 class="t-h3">Design system, kept small</h3>
       </div>
       <div class="case-text__body t-body">
-<p>Three font weights (400, 600, 800). Controls 40px or 44px tall. One set of line icons. One gold accent that always means “active” or “rated”.</p>
+        <p>Three font weights (400, 600, 800). Controls 40px or 44px tall. One set of line icons. One gold accent that means “active” or “rated”.</p>
       </div>
     </div>
     <div class="case-text">
@@ -280,7 +377,7 @@
         <h3 class="t-h3">Not yet proven</h3>
       </div>
       <div class="case-text__body t-body">
-<p>I haven’t tested it on a real phone with other people. The data comes from JustWatch via TMDB and I haven’t confirmed it against Netflix. A subtitle filter needs a server function to hold a secret key.</p>
+        <p>I use it on my own iPhone, but I haven’t run usability tests with other people. Availability comes from JustWatch via TMDB and can be wrong. I haven’t confirmed it against Netflix itself.</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -289,18 +386,20 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">08 · What I learned</h3>
+        <h3 class="t-h3">11 · What I learned</h3>
       </div>
       <div class="case-text__body t-body">
-<p><strong>Cheap change made me a more decisive designer</strong></p>
+        <p><strong>Cheap change made me a more decisive designer</strong></p>
         <p class="sp"></p>
-<p><strong>Removing is the job</strong><br>The tool adds readily. Keeping the interface simple meant deleting as often as adding. The TMDB notices, the star glyph, the half drawer all went.</p>
+        <p><strong>Removing is the job</strong><br>The tool adds readily. Keeping the interface simple meant deleting as often as adding. The star glyph, the half drawer and the service tabs all went.</p>
         <p class="sp"></p>
-<p><strong>Try it, then judge it</strong><br>When a version is quick to build, I judge it on a real screen instead of defending a sketch. Five reversals were cheaper than one wrong commitment.</p>
+        <p><strong>Try it, then judge it</strong><br>When a version is quick to build, I judge it on a real screen instead of defending a sketch.</p>
         <p class="sp"></p>
-<p><strong>A brief carries taste</strong><br>The handover file with my rules let each new session start from my preferences instead of from defaults.</p>
+        <p><strong>Consistency is my job</strong><br>I asked for a loading shimmer in the drawers and only one drawer got it. Now a change goes to every similar place, or Claude asks first.</p>
         <p class="sp"></p>
-<p><strong>Next: test with five real users</strong><br>Ask five VPN users to find a country for a film on their own phone. Measure time to answer and where they hesitate, then fix the top three issues.</p>
+        <p><strong>Write down why</strong><br>A record of reasons lets each new session start from my preferences instead of from defaults.</p>
+        <p class="sp"></p>
+        <p><strong>Next: test with five real users</strong><br>Ask five VPN users to find a country for a film on their own phone. Measure time to answer and where they hesitate, then fix the top three issues.</p>
       </div>
     </div>
     <div class="case-divider"></div>
