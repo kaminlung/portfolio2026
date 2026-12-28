@@ -56,13 +56,11 @@
     <div class="case-text case-meta">
       <div class="case-text__title">
         <h3 class="t-h3">Role</h3>
-        <h6 class="t-small">Product Designer, Product Owner</h6>
-        <h3 class="t-h3">Duration</h3>
-        <p class="t-small">1 week</p>
+        <h6 class="t-small">Product Designer</h6>
       </div>
       <div class="case-text__body">
         <h3 class="t-h3">Responsibilities</h3>
-        <p class="t-body">UI / UX Design, Product Management</p>
+        <p class="t-body">UI / UX Design</p>
         <h3 class="t-h3">Technology</h3>
         <p class="t-body">Claude Code, TMDB</p>
       </div>
@@ -70,7 +68,7 @@
     <div class="case-text case-text--stack">
       <h3 class="t-h3">Introduction</h3>
       <div class="t-body">
-        <p>A movie can be on Netflix in one country and missing in the next. Where to watch is a mobile web app that shows VPN users which country and service has the movie they want. It is live and I use it myself.</p>
+        <p>Where to watch is a mobile web app that shows in which country and on which streaming service you can watch a movie. I made it because I needed it myself, and to find out how I can work with AI as a designer. Claude wrote the code. I noticed what was wrong, questioned it and decided on the design.</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -82,7 +80,7 @@
         <h3 class="t-h3">Problem</h3>
       </div>
       <div class="case-text__body t-body">
-        <p>Most streaming lookups tell you if a movie is available in your own country. I use a VPN, so I need the opposite: I know the movie, and want to know which country to connect to. I also only want to see the services I pay for.</p>
+        <p>A movie can be on Netflix in one country and missing in the next. I use a VPN, so I can watch in other countries, but I first need to know which one. Without the app I had to search each streaming service and then guess the country.</p>
       </div>
     </div>
     <div class="case-text">
@@ -90,7 +88,7 @@
         <h3 class="t-h3">Goal</h3>
       </div>
       <div class="case-text__body t-body">
-        <p>Find the right country in a few taps on a phone, with as little on the screen as possible.</p>
+        <p>Find the right country and service in a few taps on a phone, with as little on the screen as possible.</p>
       </div>
     </div>
     <div class="case-divider"></div>
@@ -99,18 +97,43 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">Process</h3>
+        <h3 class="t-h3">How I work with Claude</h3>
       </div>
       <div class="case-text__body t-body">
-        <p>I made the design decisions and Claude Code wrote the code. I reviewed each version in the live app, often on my iPhone, and said what to change and why.</p>
+        <p>I have worked for a long time as the only designer in a team. I usually research, make mockups, test, and then wait for a developer to build the next version. Many small ideas never get tried that way.</p>
         <p class="sp"></p>
-        <p>I sent the app to friends and family to test it. Their feedback was mostly minor, and I fixed it in the next versions.</p>
+        <p>Here I could try an idea on my phone right away, so I did not need mockups. Using the app every day showed me new situations, and those made me question my own choices. I discussed them with Claude, asked for other solutions and sources, and then decided what was best for the app.</p>
+      </div>
+    </div>
+    <ol class="case-flow">
+      <li><span class="case-flow__who">Me</span><strong>Use the app</strong><span>Every day, on my phone</span></li>
+      <li><span class="case-flow__who">Me</span><strong>Notice</strong><span>Something is unclear or missing</span></li>
+      <li><span class="case-flow__who">Me and Claude</span><strong>Question</strong><span>Compare solutions and look for sources</span></li>
+      <li><span class="case-flow__who">Me</span><strong>Decide</strong><span>What matters most for this app</span></li>
+      <li><span class="case-flow__who">Claude</span><strong>Build</strong><span>A new version to try on my phone</span></li>
+    </ol>
+    <p class="case-caption t-small">Then I use the new version, and it starts again.</p>
+    <div class="case-divider"></div>
+  </section>
+
+  <section class="case-section reveal">
+    <div class="case-text">
+      <div class="case-text__title">
+        <h3 class="t-h3">1. One search bar</h3>
+      </div>
+      <div class="case-text__body t-body">
+        <p><strong>What I noticed</strong></p>
+        <p>In Claude’s first version, the search field and a large Search button were on two rows. They were two separate elements asking for attention, while searching is one action. It worked, but it kept bothering me.</p>
         <p class="sp"></p>
-        <p>The first version was a plain search page. I tried several looks before choosing the dark and gold one.</p>
+        <p><strong>What I decided</strong></p>
+        <p>One search bar with the button inside, in the brand color.</p>
+        <p class="sp"></p>
+        <p><strong>What Claude added</strong></p>
+        <p>A light that moves along the border of the search bar. I really liked it, and I would not have known this was possible.</p>
       </div>
     </div>
     <div class="case-images">
-      <div class="case-img" style="--ar:2.537"><img src="assets/images/wheretowatch/five-looks.jpg" alt="Five early versions of the app, from the first build to the dark and gold look" loading="lazy"></div>
+      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/search-bar.jpg" alt="First version: a search field with a large Search button below it. Now: one search bar with the button inside" loading="lazy"></div>
     </div>
     <div class="case-divider"></div>
   </section>
@@ -118,18 +141,28 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">1. Choosing a country</h3>
+        <h3 class="t-h3">2. Page buttons</h3>
       </div>
       <div class="case-text__body t-body">
-        <p><strong>Problem</strong></p>
-        <p>I switch country often to compare, and the dropdown hid the options behind an extra tap.</p>
+        <p><strong>What I noticed</strong></p>
+        <p>Browse has hundreds of pages. Claude’s first version had a row of small page numbers. On a phone they were spread out, confusing and hard to use.</p>
         <p class="sp"></p>
-        <p><strong>Solution</strong></p>
-        <p>A row of country chips that shows the likely countries at once. The app remembers the last one I picked.</p>
+        <p><strong>What I decided</strong></p>
+        <p>Two large buttons, Previous and Next, because I expect most people to go through the pages one by one. To go to a specific page, you type the number in the field between them.</p>
+        <p class="sp"></p>
+        <p><strong>Why not “Load more”</strong></p>
+        <p>The research is mixed. <a href="https://www.smashingmagazine.com/2016/03/pagination-infinite-scrolling-load-more-buttons/" target="_blank" rel="noopener">Baymard</a> found that people look at more products in online shops with “Load more”. <a href="https://www.nngroup.com/articles/alternatives-pagination-listing-pages/" target="_blank" rel="noopener">Nielsen Norman Group</a> warns that people often lose their place with it.</p>
+        <p class="sp"></p>
+        <p>I looked at how people use each screen:</p>
+        <p class="sp"></p>
+        <ul>
+        <li>Browse has pages. Looking for something interesting means going back and forth, and a page number helps you find a movie again.</li>
+        <li>Search has “Show more”. You know what you are looking for, and the best results are already at the top.</li>
+        </ul>
       </div>
     </div>
     <div class="case-images">
-      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/country.jpg" alt="Before: a country dropdown. Now: country chips" loading="lazy"></div>
+      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/pages.jpg" alt="First version: a row of small page numbers. Now: large Previous and Next buttons with a page field" loading="lazy"></div>
     </div>
     <div class="case-divider"></div>
   </section>
@@ -137,18 +170,14 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">2. Finding the answer in a movie</h3>
+        <h3 class="t-h3">3. A filter instead of a new tab</h3>
       </div>
       <div class="case-text__body t-body">
-        <p><strong>Problem</strong></p>
-        <p>The movie details first opened halfway. I had to drag and scroll before I could see where to watch.</p>
-        <p class="sp"></p>
-        <p><strong>Solution</strong></p>
-        <p>The drawer now opens fully. Logos of my services are on the poster, and the countries are listed per service. Services without the movie are dimmed.</p>
+        <p>We tested an extra tab with suggestions that are only available in other countries. When I used it, I asked if a filter could solve this too. The tab was removed, and Browse got a “Made in” filter. Now you can find movies from Hong Kong that you can watch in Japan, without another screen to learn.</p>
       </div>
     </div>
     <div class="case-images">
-      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/drawer.jpg" alt="First version: a half-open drawer. Now: a full drawer with service logos on the poster" loading="lazy"></div>
+      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/made-in.jpg" alt="Test: a Picks tab on the For you page. Now: a Made in filter on the Browse page" loading="lazy"></div>
     </div>
     <div class="case-divider"></div>
   </section>
@@ -156,21 +185,16 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">3. Browsing without searching</h3>
+        <h3 class="t-h3">4. Which buttons need text</h3>
       </div>
       <div class="case-text__body t-body">
-        <p><strong>Problem</strong></p>
-        <p>Every service had its own tab with several rows, all below the home page. It was a lot of scrolling, and I could not combine filters.</p>
+        <p>I first wanted an icon and text on every button in the movie details, because that is the clearest. But the buttons did not fit on smaller phones. With only icons, the two most important actions would not be clear.</p>
         <p class="sp"></p>
-        <p><strong>Solution</strong></p>
-        <p>Browse became its own page with one grid and one set of filters. A bottom bar gives direct access to Home, Browse and For you.</p>
-        <p class="sp"></p>
-        <p><strong>Why Home and Browse are separate</strong></p>
-        <p>When I showed the app to a developer, his first reaction was to ask for filters to find specific movies. That is what Browse is for. Home is for inspiration, so I kept the filters out of it.</p>
+        <p>So I chose per button. Trailer and Share are icons that most people know. “Liked it” and “Watchlist” keep their text.</p>
       </div>
     </div>
     <div class="case-images">
-      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/browse.jpg" alt="Before: a tab per service. Now: one Browse page with a bottom bar" loading="lazy"></div>
+      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/buttons.jpg" alt="Before: text on every button. Now: icons for Trailer and Share, text for Liked it and Watchlist" loading="lazy"></div>
     </div>
     <div class="case-divider"></div>
   </section>
@@ -178,11 +202,11 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">4. Get inspired</h3>
+        <h3 class="t-h3">5. Get inspired</h3>
       </div>
       <div class="case-text__body t-body">
         <p><strong>User request</strong></p>
-        <p>A Gen Z user who tested the app told me that looking through all the carousels for something to watch was a hassle. They wanted an easier way, where movies are shown to them one by one, like in Tinder.</p>
+        <p>A Gen Z user who tested the app did not want to look through all the carousels. They wanted movies to be shown to them one by one, like in Tinder.</p>
         <p class="sp"></p>
         <p><strong>The difficult part</strong></p>
         <p>The idea was simple, but what should a swipe to the right mean? And a swipe to the left? The app also learns from the swipes, so a wrong meaning would lead to the wrong movies.</p>
@@ -196,7 +220,7 @@
         </ul>
         <p class="sp"></p>
         <p><strong>What I changed</strong></p>
-        <p>In the first versions, left meant “Not for me” and it lowered your interest in those genres. I moved that to its own action, so a quick swipe to the left can no longer do that by accident.</p>
+        <p>In earlier versions, left meant “Not for me” and it lowered your interest in those genres. I moved that to its own action, so a quick swipe to the left can no longer do that by accident.</p>
       </div>
     </div>
     <div class="case-images">
@@ -217,15 +241,12 @@
     </div>
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">Personal suggestions</h3>
+        <h3 class="t-h3">Showing why</h3>
       </div>
       <div class="case-text__body t-body">
-        <p>The more you use it, the better the suggestions fit. Every like tells the app more about the genres, countries and people you enjoy.</p>
-        <p class="sp"></p>
-        <p><strong>Showing why</strong></p>
         <p>In many personalized apps it is not clear why something is suggested. I wanted to answer that question before anyone asked it. Each suggestion says why it is shown, such as “Because you liked The Matrix”. The Interests page shows what the app has learned as pills, and you can remove anything that is not right.</p>
         <p class="sp"></p>
-        <p>The developer was impressed by the interest pills, because he is often annoyed that apps such as YouTube do not make this clear.</p>
+        <p>A developer who tried the app was impressed by the pills, because apps such as YouTube do not make this clear.</p>
       </div>
     </div>
     <div class="case-images">
@@ -237,33 +258,15 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">5. Showing the service on the poster</h3>
-      </div>
-      <div class="case-text__body t-body">
-        <p><strong>User feedback</strong></p>
-        <p>Users had to open a movie first to see which streaming service it was on. That is a lot of tapping when you compare several movies.</p>
-        <p class="sp"></p>
-        <p><strong>Solution</strong></p>
-        <p>The logos of your services are now on every poster, so you can see where a movie is available while browsing.</p>
-      </div>
-    </div>
-    <div class="case-images">
-      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/logos.jpg" alt="Before: posters without a service. Now: the service logo on every poster" loading="lazy"></div>
-    </div>
-    <div class="case-divider"></div>
-  </section>
-
-  <section class="case-section reveal">
-    <div class="case-text">
-      <div class="case-text__title">
         <h3 class="t-h3">6. A home page for each country</h3>
       </div>
       <div class="case-text__body t-body">
-        <p><strong>Problem</strong></p>
-        <p>The carousels on the home page looked too similar. Popular movies are mostly international, so the page looked similar for each country.</p>
+        <p>While testing, I saw that the carousels were almost the same for every country, because popular movies are mostly international. Then there is no reason to switch country.</p>
         <p class="sp"></p>
-        <p><strong>Solution</strong></p>
-        <p>The home page now starts with movies made in the country you choose: new, popular and hidden gems. The international trending movies moved further down.</p>
+        <p>The home page now starts with movies made in the country you choose. The international movies moved further down.</p>
+        <p class="sp"></p>
+        <p><strong>Why the filters are not on Home</strong></p>
+        <p>A developer’s first reaction was to ask for filters to find specific movies. That is what Browse is for. Home is for inspiration, so I kept them separate.</p>
       </div>
     </div>
     <div class="case-images">
@@ -275,21 +278,18 @@
   <section class="case-section reveal">
     <div class="case-text">
       <div class="case-text__title">
-        <h3 class="t-h3">Other design decisions</h3>
+        <h3 class="t-h3">Feedback from friends and family</h3>
       </div>
       <div class="case-text__body t-body">
-        <p><strong>My services first</strong></p>
-        <p>Search results start with movies on the services I pay for, in any country. The rest is listed below.</p>
+        <p>As soon as I had a good version, I sent it to close friends and family. Most of their feedback was minor, and I fixed it in the next versions. The request for Get inspired also came from this.</p>
         <p class="sp"></p>
-        <p><strong>Watchlist instead of Bookmarks</strong></p>
-        <p>The name makes clear that these are movies to watch, not movies you liked.</p>
+        <p>One example: they had to open a movie to see which service it was on. Now the logos are on every poster.</p>
         <p class="sp"></p>
-        <p><strong>No number on the For you tab</strong></p>
-        <p>It looked like a missed notification.</p>
-        <p class="sp"></p>
-        <p><strong>Bottom bar hides while typing</strong></p>
-        <p>On the iPhone it moved up above the keyboard and got in the way.</p>
+        <p>I will share the app with more people to get more feedback.</p>
       </div>
+    </div>
+    <div class="case-images">
+      <div class="case-img" style="--ar:1.3834"><img src="assets/images/wheretowatch/logos.jpg" alt="Before: posters without a service. Now: the service logo on every poster" loading="lazy"></div>
     </div>
     <div class="case-divider"></div>
   </section>
@@ -300,19 +300,21 @@
         <h3 class="t-h3">Result &amp; Learnings</h3>
       </div>
       <div class="case-text__body t-body">
-        <p>The app is live at <a href="https://watch.kaminlung.com" target="_blank" rel="noopener">watch.kaminlung.com</a> and can be installed on a phone. The streaming data comes from JustWatch through TMDB.</p>
+        <p>Friends came over and we wanted to watch a specific movie. I opened the app first, instead of searching each streaming service. One search showed that it was only available in a few countries, on a few services. I would never have found it myself.</p>
         <p class="sp"></p>
-        <p><strong>What user testing changed</strong></p>
-        <ul>
-        <li>Get inspired started with a request from a Gen Z user who tested the app.</li>
-        <li>Streaming logos are now on every poster, because users had to open a movie to see where it was available.</li>
-        </ul>
+        <p>The app is live at <a href="https://watch.kaminlung.com" target="_blank" rel="noopener">watch.kaminlung.com</a>. I put it online early, so I could install it on my phone and use it every day. The streaming data comes from JustWatch through TMDB.</p>
         <p class="sp"></p>
         <p><strong>What I learned</strong></p>
         <ul>
-        <li>New features were quick to add, so I had to decide what the app did not need.</li>
-        <li>Some ideas only showed their problems in real use, such as the half-open drawer.</li>
-        <li>Most feedback was minor, but fixing it made the app easier to use. One request even became a whole new feature.</li>
+        <li>This way of working fits me. I could test and change many small things that would otherwise never have been tried.</li>
+        <li>Claude can build an idea quickly, but I still have to notice what feels wrong and explain why.</li>
+        <li>I cannot judge the quality of the code myself. For a bigger product, I would want a developer to review it.</li>
+        </ul>
+        <p class="sp"></p>
+        <p><strong>Still to do</strong></p>
+        <ul>
+        <li>Show if a movie has subtitles in your language. A movie can be available, but not with the subtitles you need.</li>
+        <li>Make it clear again that you can paste an IMDb link in the search bar, because people often send me those. When I added search for actors and directors, that became more important to show.</li>
         </ul>
       </div>
     </div>
