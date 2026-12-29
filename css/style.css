@@ -311,8 +311,9 @@ h2, h3, h6, p, li { white-space: pre-wrap; }
 .ar-pastwork { aspect-ratio: 1.33333; }
 .ar-mobileshop { aspect-ratio: 1.70857; }
 .ar-gpcasino { aspect-ratio: 1.33444; }
-.ar-wheretowatch { aspect-ratio: 3.2143; }
-@media (max-width: 809.98px) { .ar-wheretowatch { aspect-ratio: 1.8; } }
+.ar-wheretowatch { aspect-ratio: 3.33333; background: var(--white); }
+.ar-wheretowatch img { object-fit: contain; }
+@media (max-width: 809.98px) { .ar-wheretowatch { aspect-ratio: 1.66667; } }
 
 /* ---------- About (feature rows) ---------- */
 .feature {
@@ -717,3 +718,14 @@ h2, h3, h6, p, li { white-space: pre-wrap; }
 @media (max-width: 809.98px) { .hide-p { display: none !important; } }
 .case-images--row { flex-direction: row; justify-content: center; }
 .case-images--row .case-img { flex: none; }
+
+/* workflow steps */
+.case-flow { display: flex; gap: 34px; width: 100%; margin: 0; padding: 0; list-style: none; }
+.case-flow li { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 20px 16px; border: 1px solid #d9d9d9; border-radius: 12px; font-size: 14px; line-height: 1.45; }
+.case-flow strong { font-size: 18px; font-weight: 700; }
+.case-flow__who { color: #666; }
+.case-flow li:not(:last-child)::after { content: "\2192"; position: absolute; top: 50%; right: -26px; width: 18px; text-align: center; font-size: 18px; transform: translateY(-50%); }
+@media (max-width: 1199.98px) {
+  .case-flow { flex-direction: column; }
+  .case-flow li:not(:last-child)::after { top: auto; right: auto; bottom: -30px; left: 50%; transform: translateX(-50%) rotate(90deg); }
+}
